@@ -14,7 +14,6 @@ Este projeto foi construído do zero com o objetivo de aprimorar a criação de 
 ## 🛠️ Tecnologias Utilizadas
 * **HTML5:** Estrutura e semântica web.
 * **CSS3:** Estilização, layout e técnicas de responsividade.
-* *(Se você usou JavaScript neste projeto, adicione aqui: **JavaScript:** Interatividade e manipulação do DOM).*
 
 ## 💻 Desenvolvimento via Terminal
 Todo o fluxo de desenvolvimento, edição de arquivos e versionamento de código foi realizado com agilidade e eficiência utilizando linha de comando via **Termux** e **Nano**.
